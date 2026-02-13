@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+labels.txt
+data/test/0/example.jpg
+# Ignore local HuggingFace cache if created in repo
+hf_cache/
+# Python virtual env artifacts
+.Python
+env/
+venv/
+# IDE files
+.vscode/
+# Large exported model (don't commit)
+birds_mobilenetv2.keras
+# Dataset directory (generated at runtime)
+data/
+
